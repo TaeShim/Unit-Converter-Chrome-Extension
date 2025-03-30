@@ -1,6 +1,7 @@
 body {
     font-family: Helvetica, sans-serif;
     margin: 0;
+    min-width: 80vh;
 }
 
 .top-half {
@@ -17,7 +18,8 @@ body {
 }
 
 #btn {
-    margin-top: 20px;
+    transform: scale(1.4);
+    margin-top: 25px;
     font-size: 13px;
     padding: 5px 14px;
     border: solid white;
@@ -27,8 +29,8 @@ body {
 }
 
 #user-input {
-    width: 70px;
-    height: 60px;
+    width: 140px;
+    height: 120px;
     background-color: transparent;
     border: white solid 1px;
     border-radius: 5px;
@@ -43,7 +45,7 @@ body {
     flex-direction: column;
     align-items: center;
     background-color: #e9e9f7;
-    height: 100vh;
+    height: 300px;
 }
 
 .res-title {
@@ -63,8 +65,8 @@ body {
     flex-direction: column;
     align-items: center;
     background-color: white;
-    border-radius: 5px;
-    margin: 10px;
-    width: 80%;
+    border-radius: 9px;
+    margin: 15px;
+    width: 90%;
     height: 60px;
 }

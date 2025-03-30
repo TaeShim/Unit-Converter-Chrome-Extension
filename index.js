@@ -31,6 +31,13 @@ conversion = [
     }
 ]
 
+window.addEventListener('DOMContentLoaded', () => {
+    const saved = JSON.parse(localStorage.getItem('number'));
+    if (saved) {
+        inputEl.value = saved;
+    }
+});
+
 btnEl.addEventListener('click', function() { 
     if (isNaN(parseFloat(inputEl.value))) {
         alert('Put a number lil bro')
@@ -38,6 +45,10 @@ btnEl.addEventListener('click', function() {
     }
     
     let value = parseFloat(inputEl.value) 
+    
+    if (JSON.parse(localStorage.getItem('number'))) {
+        value = JSON.parse(localStorage.getItem('number'))
+    }
  
     conversion.forEach(conv => {
         elementId = document.getElementById(conv.id)
@@ -48,6 +59,8 @@ btnEl.addEventListener('click', function() {
         toUnit2 = conv.toUnit2(value).toFixed(2)
         
         elementId.textContent = `${value} ${unit2} = ${toUnit2} ${unit1} | ${value} ${unit1} = ${toUnit1} ${unit2}`  
-    }) 
+    })
+    
+    localStorage.setItem('number', JSON.stringify(value))
 })
 
